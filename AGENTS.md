@@ -32,7 +32,7 @@ Data tables at the top of the script drive everything:
 
 - `ERUPT_VER` / `BOOT_VER` — version constants. Bumping Erupt is a one-line change to `ERUPT_VER`, which also reaches the node templates as `ctx.ver`.
 - `LANG` — en/zh UI strings. Every visible string goes through `t(key)`; module descriptions use `desc` / `descZh` on the module itself. Locale is auto-detected from `navigator.language` and toggled by the header button.
-- `MODULES` — the module catalogue. Flags control grouping and behavior: `ai: true` (AI section), `data: true` (data-source section), `pro: true` + `proUrl` (commercial; emitted as a *commented* dependency and links to pricing), `requires: '<id>'` (dependency chain, resolved recursively in `toggleMod` — selecting `erupt-ai-staff` pulls in `erupt-ai-claw` then `erupt-ai`; deselecting cascades the other way), `tag` (NEW / PRO badge). Adding a module = adding one entry here.
+- `MODULES` — the module catalogue. Flags control grouping and behavior: `ai: true` (AI section), `data: true` (data-source section), `pro: true` + `proUrl` (commercial; emitted as a *commented* dependency and links to pricing), `requires: '<id>'` (dependency chain, resolved recursively in `toggleMod` — selecting `erupt-ai-staff` pulls in `erupt-ai-claw` then `erupt-ai`; deselecting cascades the other way), `tag` (NEW / PRO badge). Adding a module = adding one entry here **plus a `VIZ['<id>']` hover sketch in `viz.js`** — every module card, open-source or PRO, needs one.
 - `APPS` — the ready-made apps of the last step; each links to `https://github.com/erupt-io/<id>`.
 - `DB` — per-database `mvn` / `gradle` dependency snippets and a `yml(artifact)` datasource template.
 - `JAVA_VERSIONS`, `LOCALES` — dropdown options.

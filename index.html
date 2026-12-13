@@ -1068,7 +1068,7 @@
 <script>
     const {createApp, reactive, ref, computed, watch, onMounted} = Vue;
 
-    const ERUPT_VER = '2.4.0';
+    const ERUPT_VER = '2.5.0';
     const BOOT_VER = '3.5.16';
 
     const LANG = {
@@ -1210,6 +1210,7 @@
         {id: 'erupt-config', name: 'Config', icon: '🎛️', desc: 'Runtime settings per Spring profile, applied without a restart', descZh: '运行时配置 — 按 Spring Profile 分层，保存即生效无需重启', tag: 'NEW'},
         {id: 'erupt-revision', name: 'Revision', icon: '🕘', desc: 'Field-level record history with rollback and a recycle bin', descZh: '记录历史 — 字段级变更、回滚与回收站', tag: 'NEW'},
         {id: 'erupt-file-center', name: 'File Center', icon: '🗄️', desc: 'Finder-style file browser over uploads, local folders, S3 and SFTP', descZh: '文件中心 — Finder 式浏览上传目录、本地文件夹、S3 与 SFTP', tag: 'NEW'},
+        {id: 'erupt-feedback', name: 'Feedback', icon: '📌', desc: 'Pick an element on any page and leave feedback on it — assignee, status, reply', descZh: '页面反馈 — 在任意页面圈选元素留下反馈，指派、跟进与回复', tag: 'NEW'},
         {id: 'erupt-designer', name: 'Designer', icon: '✏️', desc: 'Visual form designer — drag-and-drop entity models at runtime, publish without restart', descZh: '可视化表单设计器 — 运行时拖拽设计实体模型，无需重启发布'},
         {id: 'erupt-atlas', name: 'Atlas', icon: '🕸️', desc: 'Live model relation graph with structural audit — dependency cycles, shared tables, orphans, permission drift', descZh: '模型关系图谱与结构审计 — 依赖环、共享表、孤立模型、权限漂移', tag: 'NEW'},
 
@@ -1246,6 +1247,7 @@
         {id: 'erupt-flow', name: 'Flow', icon: '🔀', desc: 'Workflow / approval engine', descZh: '流程引擎 / 审批工作流', tag: 'PRO', pro: true, proUrl: 'https://www.erupt.xyz/#!/flow'},
         {id: 'erupt-tenant', name: 'SaaS', icon: '🏢', desc: 'Multi-tenant infrastructure', descZh: '多租户基建', tag: 'PRO', pro: true, proUrl: 'https://www.erupt.xyz/?utm_source=start&utm_medium=card_tenant&utm_campaign=pro#!/pro'},
         {id: 'erupt-cube', name: 'Cube', icon: '🧊', desc: 'BI platform with semantic layer', descZh: 'BI 平台 / 语义层', tag: 'PRO', pro: true, proUrl: 'https://www.erupt.xyz/#!/cube'},
+        {id: 'erupt-iam', name: 'IAM', icon: '🛡️', desc: 'Identity & access — password / login policies, passkeys, directory sync, SCIM, field and row permissions', descZh: '身份与访问 — 密码与登录策略、通行密钥、目录同步、SCIM、字段与行权限', tag: 'PRO', pro: true, proUrl: 'https://www.erupt.xyz/?utm_source=start&utm_medium=card_iam&utm_campaign=pro#!/iam'},
     ];
 
     const DB = {

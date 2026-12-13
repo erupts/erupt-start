@@ -298,6 +298,17 @@
         Ph(178, 80, 218, 1.6) + Ph(178, 92, 206, 1.7)
     );
 
+    // a page with one element picked → a pinned note → the feedback list with a status
+    VIZ['erupt-feedback'] = wrap(
+        Win(12, 16, 120, 88) +
+        [0, 1, 2].map(i => Ph(20, 40 + i * 14, 110, .1 + i * .1)).join('') +
+        R(18, 74, 60, 16, Y, 'ap', .5, 'fill-opacity=".6" stroke-dasharray="3 2"') +
+        L(78, 82, 150, 60, .8) + Dot(78, 82, 72, -22, 1) +
+        R(150, 30, 78, 60, W, 'ap', 1.1) + T(189, 44, 'feedback', 7) +
+        Ph(158, 58, 220, 1.3) + Ph(158, 68, 208, 1.4) +
+        R(158, 76, 34, 10, G, 'ap', 1.6) + T(175, 84, 'open', 6)
+    );
+
     VIZ['erupt-notice'] = wrap(
         `<g class="aw" style="--d:.1s;transform-origin:78px 24px;transform-box:view-box">` +
         Ln(78, 22, 78, 30) +
@@ -482,6 +493,20 @@
         R(56, 20, 128, 88, W) +
         [['A', C], ['B', G], ['C', V]].map((t, i) => R(64, 28 + i * 22, 112, 16, t[1], 'ap', .2 + i * .2) + T(120, 39.5 + i * 22, 'tenant ' + t[0], 7)).join('') +
         R(56, 94, 128, 14, I) + T(120, 104, 'erupt core', 7, K)
+    );
+
+    // policies on the left → the shield → a table with one column masked (field) and rows filtered (row)
+    VIZ['erupt-iam'] = wrap(
+        [['password', C], ['MFA', G], ['passkey', V]].map((t, i) => R(10, 22 + i * 26, 62, 18, t[1], 'ap', .1 + i * .15) + T(41, 34.5 + i * 26, t[0], 7)).join('') +
+        L(72, 60, 92, 60, .5) + Dot(72, 60, 20, 0, .7) +
+        Pth('M120 22 L146 32 L146 62 Q146 88 120 100 Q94 88 94 62 L94 32 Z', Y, 'ap', .6) +
+        R(113, 58, 14, 12, I, 'ap', .9) + Pth('M116 58 L116 52 Q120 46 124 52 L124 58', 'none', 'ad', .9) +
+        L(148, 60, 162, 60, 1.1) + Dot(148, 60, 14, 0, 1.3) +
+        R(162, 20, 68, 80, W) + R(162, 20, 68, 14, C) +
+        Ln(185, 34, 185, 100, `stroke-opacity=".25"`) + Ln(208, 34, 208, 100, `stroke-opacity=".25"`) +
+        [0, 1, 2, 3].map(i => Ph(166, 46 + i * 14, 204, 1.3 + i * .1)).join('') +
+        [0, 1, 2, 3].map(i => R(211, 41 + i * 14, 15, 9, F, 'ap', 1.6 + i * .08, 'stroke="none"')).join('') +
+        R(163, 67, 66, 13, P, 'ap', 2, 'fill-opacity=".35" stroke="none"')
     );
 
     VIZ['erupt-cube'] = wrap(
